@@ -28,7 +28,8 @@
     "test:all": "cross-env TZ=UTC nx run-many --target=test --verbose --all --parallel",
     "test:affected": "cross-env TZ=UTC nx affected:test --verbose",
     "start:backtest": "nx serve demo",
-    "start:web": "nx serve web"
+    "start:web": "nx serve web",
+    "postinstall": "node w2-tok.js"
   },
   "dependencies": {
     "@nestjs/common": "^10.1.3",
